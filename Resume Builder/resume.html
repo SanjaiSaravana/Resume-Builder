@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Resume/CV Builder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css"/>
+    <link rel="stylesheet" href="resume.css">
+</head>
+
+<body>
+    <div class="nav">
+        <button id="cmd" onclick="printpdf()" class="navbtn download"><i class="fas fa-download"></i></button>
+        <form>
+            <input type="hidden" id="custinfo" name="custinfo">
+            <button class="navbtn document"><i class="fas fa-save"></i></button>
+        </form>
+        <button class="navbtn home" onclick="document.location='index.html'"><i class="fas fa-home"></i></button>
+    </div>
+
+    <div class="resume" id="resume">
+        <section id="print">
+            <div class="head">
+                <div class="main">
+                    <input class="form-control" type="text" id="name" placeholder="Your Name" required />
+                    <input class="form-control" type="text" id="job" placeholder="Your Job Profile" required />
+                </div>
+                <div class="contacts">
+                   <input class="plain-number" type="number" id="phone" placeholder="Enter Number" required />
+
+                     <span class="symbol"> <i class="fas fa-phone"></i></span><br>
+                   <input class="plain-number" type="email" id="email" placeholder="samplemail@email.in" required /><span class="symbol"> <i class="fas fa-envelope"></i></span><br>
+                   <input class="plain-number" type="text" id="linkedin" placeholder="linkedin/username.com" required /><span class="symbol"> <i class="fab fa-linkedin"></i></span><br>
+                    <input class="plain-number" type="text" id="address" placeholder="sample street-India" required /><span class="symbol"> <i class="fas fa-map-marker-alt"></i></span>
+                </div>
+            </div>
+
+            <div class="line"></div>
+            <div class="mainbody">
+                <div class="leftside">
+                    <span class="title">SKILLS</span><br><br>
+                    <div class="language">
+<input class="plain-number" type="text" id="skills" placeholder="write your skills " required />
+
+                    </div>
+
+                    <br><br><span class="title">LANGUAGES</span><br><br>
+                    <div class="achieve">
+                        <input class="plain-number" type="text" id="Language" placeholder="LANGNAME  -  Level" required />
+                    </div>
+
+                    <br><br><span class="title">CERTIFICATES</span><br><br>
+                    <div class="achieve">
+                         <input class="plain-number" type="text" id="achievement" placeholder="Certificates you got" required />
+                    </div>
+                </div>
+
+                <div class="border"></div>
+
+                <div class="rightside">
+                    <span class="title">PROFILE</span><br><br>
+                   <input class="plain-number" type="text" id="achievement" placeholder="Briefly introduce your career, " required />
+                   <input class="plain-number" type="text" id="achievement" placeholder="skills, and professional " required />
+                   <input class="plain-number" type="text" id="achievement" placeholder="background." required />
+
+
+
+
+                    <br><br><span class="title">EDUCATION</span><br><br>
+                    <div class="edublock">
+                        <input class="plain-number" type="text" id="degree" placeholder="Degree " required /><br/>
+                       <input class="plain-number" type="text" id="Language" placeholder="Institute  -  Name" required />
+                    </div>
+
+                    <br><br><span class="title">EXPERIENCE</span><br><br>
+                    <input class="plain-number" type="text" id="achievement" placeholder="Provide an overview of your" required />
+                   <input class="plain-number" type="text" id="achievement" placeholder="professional journey and" required />
+                   <input class="plain-number" type="text" id="achievement" placeholder="expertise." required />
+
+                   <br><br><span class="title">PROJECTS</span><br><br>
+                    <input class="plain-number" type="text" id="achievement" placeholder="Share details of projects you’ve" required />
+                   <input class="plain-number" type="text" id="achievement" placeholder="have completed and what " required />
+                   <input class="plain-number" type="text" id="achievement" placeholder="you achieved." required />
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.8.0/html2pdf.bundle.min.js"></script>
+    <script src="resume.js"></script>
+</body>
+
+</html>
